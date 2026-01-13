@@ -1,0 +1,30 @@
+.calulator {
+  width: 250px;
+  margin: 2em;
+}
+
+.button-container button {
+  height: 40px;
+  margin: 0;
+}
+
+.input-container {
+  width: 200px;
+}
+
+.input-container input {
+  width: 100%;
+}
+.output {
+  width: 200px;
+  text-align: center;
+  height: 20px;
+}
+
+.button-container {
+  width: 200px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+  margin-top: 1em;
+}
