@@ -27,7 +27,7 @@ export default function Calculator() {
   }
   return (
     <div className="calulator">
-      <h1>Calculator App</h1>
+      <h1>React Calculator</h1>
       <div className="input-container">
         <input type="text" value={input} />
       </div>
